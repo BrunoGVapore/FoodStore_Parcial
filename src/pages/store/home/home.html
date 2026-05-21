@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Store - Catálogo</title>
+    <link rel="stylesheet" href="../../../style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="logo">Food Store</h1>
+        <nav>
+            <ul>
+                <li><a href="/src/pages/store/home/home.html">Catálogo</a></li>
+                <li><a href="/src/pages/store/cart/cart.html">Carrito <span class="contadorCarrito">(0)</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="layout">
+
+        <aside class="sidebarCategorias">
+            <h2 class="sidebarTitulo">Categorías</h2>
+            <ul class="categoriasContainer"></ul>
+        </aside>
+
+        <main class="contenedorMain">
+            <form class="buscador">
+                <label for="buscarProducto">Buscar Productos</label>
+                <input id="buscarProducto" type="text" placeholder="Ej: Hamburguesa">
+                <button type="submit">Buscar</button>
+            </form>
+            <section id="contenedorProductos">
+            </section>
+        </main>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Food Store. Todos los derechos reservados</p>
+    </footer>
+
+    <script type="module" src="./home.ts"></script>
+</body>
+</html>
